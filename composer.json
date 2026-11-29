@@ -52,7 +52,7 @@
         "symfony/maker-bundle": "^1.68.0",
         "symfony/stopwatch": "~8.1.12",
         "symfony/web-profiler-bundle": "~8.1.12",
-        "vincentlanglet/twig-cs-fixer": "^4.1.2"
+        "vincentlanglet/twig-cs-fixer": "^4.2.0"
     },
     "replace": {
         "paragonie/random_compat": "^2.0",
