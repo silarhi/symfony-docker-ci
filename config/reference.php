@@ -265,7 +265,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         gc_divisor?: scalar|Param|null,
  *         gc_probability?: scalar|Param|null,
  *         gc_maxlifetime?: scalar|Param|null,
- *         save_path?: scalar|Param|null, // Defaults to "%kernel.cache_dir%/sessions" if the "handler_id" option is not null.
+ *         save_path?: scalar|Param|null, // Defaults to "%kernel.share_dir%/sessions" if the "handler_id" option is not null.
  *         metadata_update_threshold?: int|Param, // Seconds to wait between 2 session metadata updates. // Default: 0
  *     },
  *     request?: bool|array{ // Request configuration
@@ -528,7 +528,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         },
  *         mock_response_factory?: scalar|Param|null, // `true` to always return empty 200 responses, or the id of the service to use to generate mock responses - which should be either an invokable or an iterable.
  *         scoped_clients?: array<string, Param|string|array{ // Default: []
- *             scope?: scalar|Param|null, // The regular expression that the request URL must match before adding the other options. When none is provided, the base URI is used instead.
+ *             scope?: scalar|Param|null, // The regular expression that the request URL must match before adding the other options. When none is provided, the base URI is used instead. The regular expression should end with a "/", for example "https://api\.github\.com/", so that it doesn't match other hosts.
  *             base_uri?: scalar|Param|null, // The URI to resolve relative URLs, following rules in RFC 3985, section 2.
  *             auth_basic?: scalar|Param|null, // An HTTP Basic authentication "username:password".
  *             auth_bearer?: scalar|Param|null, // A token enabling HTTP Bearer authorization.
@@ -1305,6 +1305,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     },
  *     resolve_metadata?: bool|Param, // Whether to resolve image metadata (dimensions) from the source by default. Filesystem loaders default to true. // Default: false
  *     preload?: bool|Param, // Preload priority images through a Link header (and 103 Early Hints when sent). Needs symfony/web-link, does nothing without it. // Default: true
+ *     placeholder_onload?: bool|Param, // Remove the placeholder of a loaded image with an inline onload handler. Turn off under a Content-Security-Policy forbidding inline handlers, and render picasso_placeholder_script() in the <head> instead. // Default: true
  *     collector?: bool|Param, // Enable the web profiler data collector for Picasso. Disabled by default; turn on in dev to debug image rendering. // Default: false
  *     default_placeholder?: scalar|Param|null, // Default placeholder name. Auto-detected when only one is configured. // Default: null
  *     placeholders?: array<string, array{ // Default: []
@@ -1319,6 +1320,17 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         components_y?: int|Param, // Vertical BlurHash components (1–9). // Default: 3
  *         driver?: scalar|Param|null, // Image processing driver for BlurHash (gd or imagick). // Default: "gd"
  *         service?: scalar|Param|null, // Service ID for custom placeholders (type: service). // Default: null
+ *     }>,
+ *     presets?: array<string, array{ // Default: []
+ *         width?: int|Param, // Display width. // Default: null
+ *         height?: int|Param, // Display height. // Default: null
+ *         sizes?: scalar|Param|null, // Responsive sizes attribute. // Default: null
+ *         quality?: int|Param, // Quality (1–100). // Default: null
+ *         fit?: scalar|Param|null, // Fit mode (contain, cover, crop, fill, crop-<x>-<y>…). // Default: null
+ *         placeholder?: scalar|Param|null, // true or false to enable or disable the placeholder, or a placeholder name. // Default: null
+ *         loader?: scalar|Param|null, // Loader name. // Default: null
+ *         transformer?: scalar|Param|null, // Transformer name. // Default: null
+ *         modifiers?: array<string, scalar|Param|null>,
  *     }>,
  *     loaders?: array<string, array{ // Default: []
  *         enabled?: bool|Param, // Default: true
@@ -1344,6 +1356,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         cache?: scalar|Param|null, // Glide cache target. Either a local path or a Flysystem storage name (resolved via FlysystemRegistry). // Default: null
  *         driver?: scalar|Param|null, // Default: "gd"
  *         max_image_size?: int|Param, // Max image size for glide. // Default: null
+ *         watermarks?: scalar|Param|null, // Glide: directory or Flysystem storage name holding the watermark images the "mark" modifier names. // Default: null
  *         base_url?: scalar|Param|null, // Imgix: source domain (e.g. https://my-source.imgix.net). Glide: optional scheme and host prepended to generated image URLs, e.g. a CDN (https://img.example.com). // Default: null
  *         api_key?: scalar|Param|null, // Imgix API key for cache purge operations. // Default: null
  *         http_client?: scalar|Param|null, // PSR-18 HTTP client service ID for imgix purge. // Default: null
