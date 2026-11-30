@@ -15,7 +15,7 @@
         "pragmarx/google2fa": "^9.1.0",
         "sentry/sentry-symfony": "^5.17.0",
         "silarhi/picasso-bundle": "^2.9.0",
-        "silarhi/ux-icons-js-bundle": "^0.3.2",
+        "silarhi/ux-icons-js-bundle": "^0.4.0",
         "symfony/asset": "~8.1.12",
         "symfony/console": "~8.1.12",
         "symfony/dotenv": "~8.1.6",
