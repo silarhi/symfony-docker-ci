@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@tabler/core':
         specifier: ^1.7.5
-        version: 1.7.5
+        version: 1.8.1
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.8
@@ -836,8 +836,8 @@ packages:
       '@hotwired/stimulus': ^3.0.0
       '@hotwired/turbo': ^7.1.0 || ^8.0
 
-  '@tabler/core@1.7.5':
-    resolution: {integrity: sha512-lqR2kfrxvH6q0fESm4ABJk3lhUJGQ/tBtiNi4oSCvDgMNljStTLpY38F+e5EtaUqufpbZq8MIxN94QK8cTApAA==}
+  '@tabler/core@1.8.1':
+    resolution: {integrity: sha512-pQeCKv8UhBGIcjwNIiARpWcrKyzt4CM/BFPpjjHWe5HZuGcdVcZKdEZmWeOD4RkZ9ghod4PRvKKeHzrBfXOnoQ==}
     engines: {node: '>=20'}
     peerDependencies:
       vanilla-calendar-pro: ^3.3.2
@@ -1778,7 +1778,7 @@ snapshots:
       '@hotwired/stimulus': 3.2.2
       '@hotwired/turbo': 8.0.23
 
-  '@tabler/core@1.7.5':
+  '@tabler/core@1.8.1':
     dependencies:
       '@popperjs/core': 2.11.8
 
