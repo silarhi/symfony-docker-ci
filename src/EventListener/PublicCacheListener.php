@@ -18,6 +18,7 @@ use Symfony\Component\HttpFoundation\Session\Session;
 use Symfony\Component\HttpKernel\Event\ResponseEvent;
 use Symfony\Component\HttpKernel\EventListener\AbstractSessionListener;
 use Symfony\Component\Security\Core\Authentication\Token\Storage\TokenStorageInterface;
+use Symfony\Component\Security\Core\User\UserInterface;
 
 /**
  * Keeps a page of #[Cache(public: true)] shared by the CDN for a visitor who cannot be anyone, and gives it an ETag:
@@ -73,7 +74,7 @@ final readonly class PublicCacheListener
         }
 
         // Logged in on this very request
-        if (null !== $this->tokenStorage->getToken()?->getUser()) {
+        if ($this->tokenStorage->getToken()?->getUser() instanceof UserInterface) {
             return false;
         }
 
