@@ -1,6 +1,6 @@
 # Symfony CI
 
-[![CircleCI](https://circleci.com/gh/silarhi/symfony-docker-ci.svg?style=svg)](https://circleci.com/gh/silarhi/symfony-docker-ci)
+[![CircleCI](https://circleci.com/gh/silarhi/symfony-docker-ci.svg?style=svg)](https://app.circleci.com/pipelines/github/silarhi/symfony-docker-ci)
 
 A POC of CI with Symfony, Docker & CircleCI
 
