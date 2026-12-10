@@ -4,4 +4,4 @@ allowBuilds:
     '@parcel/watcher': false
 # Released less than a day before it was added here, under the pnpm minimum release age
 minimumReleaseAgeExclude:
-    - '@silarhi/ux-icons-js@0.3.1'
+    - '@silarhi/ux-icons-js@1.0.0'
