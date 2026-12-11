@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "64c3d9946cd70f0b89fa5b3949c2368f",
+    "content-hash": "b92c705c8e7d74d9e7e841adb0eb60ed",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -2158,16 +2158,16 @@
         },
         {
             "name": "silarhi/picasso-bundle",
-            "version": "v2.10.1",
+            "version": "v2.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/silarhi/picasso-bundle.git",
-                "reference": "26a3c29bcdf27df769e30d08b8e02f9f5f638a96"
+                "reference": "30843d989fd94b5f7c403875f2476026065afd0b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/silarhi/picasso-bundle/zipball/26a3c29bcdf27df769e30d08b8e02f9f5f638a96",
-                "reference": "26a3c29bcdf27df769e30d08b8e02f9f5f638a96",
+                "url": "https://api.github.com/repos/silarhi/picasso-bundle/zipball/30843d989fd94b5f7c403875f2476026065afd0b",
+                "reference": "30843d989fd94b5f7c403875f2476026065afd0b",
                 "shasum": ""
             },
             "require": {
@@ -2291,8 +2291,8 @@
                 "issues": "https://github.com/silarhi/picasso-bundle/issues",
                 "source": "https://github.com/silarhi/picasso-bundle"
             },
-            "time": "2026-12-07T15:45:37+00:00",
-            "published-time": "2026-12-07T15:51:27+00:00"
+            "time": "2026-12-08T14:59:24+00:00",
+            "published-time": "2026-12-08T15:00:09+00:00"
         },
         {
             "name": "silarhi/ux-icons-js-bundle",
