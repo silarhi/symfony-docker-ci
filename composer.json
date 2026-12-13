@@ -13,7 +13,7 @@
         "league/commonmark": "^2.10.11",
         "league/glide-symfony": "^2.2.0",
         "pragmarx/google2fa": "^9.1.0",
-        "sentry/sentry-symfony": "^5.17.1",
+        "sentry/sentry-symfony": "^5.17.2",
         "silarhi/picasso-bundle": "^2.13.0",
         "silarhi/ux-icons-js-bundle": "^1.0",
         "symfony/asset": "~8.2.0",
