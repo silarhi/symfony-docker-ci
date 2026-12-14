@@ -321,12 +321,6 @@ config/
 
 **Current State**: No automated tests present in this demo application.
 
-**For Production**: Would typically include:
-
-- PHPUnit for unit/integration tests
-- Symfony's WebTestCase for functional tests
-- Jest/React Testing Library for JavaScript tests
-
 ## Common Patterns
 
 ### Adding a New Route
