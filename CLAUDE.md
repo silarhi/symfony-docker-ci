@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Symfony 8.1 demonstration application showcasing continuous integration/deployment with Docker and CircleCI. The project demonstrates:
+This is a Symfony 8.2 demonstration application showcasing continuous integration/deployment with Docker and CircleCI. The project demonstrates:
 
 - Custom two-factor authentication implementation
 - Dynamic image processing with League Glide (`/images`) and a `silarhi/picasso-bundle` showcase (`/picasso`)
@@ -114,15 +114,15 @@ The application implements a custom 2FA system using multiple authenticators:
 2. **TwoFactorsAuthenticator** (src/Security/TwoFactorsAuthenticator.php)
     - Validates TOTP codes using Google2FA
     - Second authenticator in the chain
+    - Grants `ROLE_2FA_SUCCEED` in `createToken()` upon successful 2FA completion
     - Works in conjunction with DoubleAuthentificationListener
 
 3. **DoubleAuthentificationListener** (src/EventListener/DoubleAuthentificationListener.php)
-    - Manages 2FA workflow via event subscription
-    - Grants `ROLE_2FA_SUCCEED` upon successful 2FA completion
-    - Redirects to `/setup-2FA` if user hasn't set up 2FA yet
-    - Uses session storage for QR code secrets during setup
+    - Manages 2FA workflow via a `kernel.request` listener (`#[AsEventListener]`)
+    - Redirects the protected page to `/setup-2FA` while the token lacks `ROLE_2FA_SUCCEED`
+    - The setup page (`SecurityController::setup()`) keeps the QR code secret in the session
 
-**Key Implementation Detail**: The security system uses a custom role `ROLE_2FA_SUCCEED` to track 2FA completion status. This role is granted dynamically by the event subscriber and is used to protect sensitive routes.
+**Key Implementation Detail**: The security system uses a custom role `ROLE_2FA_SUCCEED` to track 2FA completion status. This role is granted dynamically by `TwoFactorsAuthenticator` and checked by the event listener to protect sensitive routes.
 
 ### Image Processing
 
@@ -263,7 +263,7 @@ Required for deployment (see config/packages/twig.yaml and Dockerfile):
 
 ### Docker Multi-Stage Build
 
-The Dockerfile (base `silarhi/php-apache:8.5-frankenphp-alpine` + `node:24-alpine`) uses a multi-stage build:
+The Dockerfile (base `silarhi/php-apache:8.6-frankenphp-alpine` + `node:26-alpine`) uses a multi-stage build:
 
 1. **php_base**: PHP image + extensions (exif, gd: the QR code of the 2FA setup is an SVG)
 2. **php_builder**: Install PHP dependencies with Composer
@@ -275,7 +275,7 @@ The final image runs FrankenPHP in worker mode (`FRANKENPHP_CONFIG="import symfo
 cerfahub.fr), as `www-data`: services live across requests, so keep them stateless. `docker/php.ini` is copied as
 `zz-app.ini`, after the base image's `app.ini` (opcache, realpath cache).
 
-**Important**: The build process:
+The build process:
 
 - Uses `--classmap-authoritative` for production optimization
 - Warms Symfony cache before deployment
@@ -287,7 +287,7 @@ cerfahub.fr), as `www-data`: services live across requests, so keep them statele
 ```
 src/
 ├── Controller/        # HTTP request handlers
-├── EventSubscriber/   # Symfony event listeners (2FA logic)
+├── EventListener/     # Symfony event listeners (2FA logic, public HTTP cache)
 ├── Form/             # Symfony form types (2FA activation)
 ├── Security/         # Authenticators (login + 2FA)
 └── Twig/             # Custom Twig extensions (asset URLs)
