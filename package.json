@@ -31,26 +31,26 @@
         "@fullhuman/postcss-purgecss": "^9.1.0",
         "@hotwired/stimulus": "^3.2.2",
         "@hotwired/turbo": "^8.0.23",
-        "@silarhi/ux-icons-js": "^1.0",
+        "@silarhi/ux-icons-js": "^1.1.0",
         "@symfony/reprise": "^1.5.1",
         "@symfony/ux-turbo": "file:vendor/symfony/ux-turbo/assets",
-        "@types/node": "^26.6.11",
+        "@types/node": "^26.6.12",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.1",
         "husky": "^9.1.7",
-        "knip": "^6.52.0",
-        "lint-staged": "^17.6.3",
-        "postcss": "^8.5.34",
+        "knip": "^6.55.0",
+        "lint-staged": "^17.7.0",
+        "postcss": "^8.5.35",
         "prettier": "^3.10.2",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
-        "sass": "^1.108.2",
+        "sass": "^1.109.0",
         "typescript": "^7.0.2",
-        "vite": "^8.4.1"
+        "vite": "^8.4.2"
     },
     "dependencies": {
-        "@tabler/core": "^1.8.1"
+        "@tabler/core": "^1.8.2"
     },
     "packageManager": "pnpm@12.29.0"
 }
