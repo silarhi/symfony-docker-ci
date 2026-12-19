@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4ea42a0533b887f62a38ce8183595879",
+    "content-hash": "44526912d97ca223216904bacd8cd396",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -6604,16 +6604,16 @@
         },
         {
             "name": "symfony/ux-icons",
-            "version": "v3.9.0",
+            "version": "v3.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/ux-icons.git",
-                "reference": "2c93b14490d86c6f131bed72989ce7c04382ca0c"
+                "reference": "898bc7b89fc58db8ac86f40c3ba5ae731636af62"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/ux-icons/zipball/2c93b14490d86c6f131bed72989ce7c04382ca0c",
-                "reference": "2c93b14490d86c6f131bed72989ce7c04382ca0c",
+                "url": "https://api.github.com/repos/symfony/ux-icons/zipball/898bc7b89fc58db8ac86f40c3ba5ae731636af62",
+                "reference": "898bc7b89fc58db8ac86f40c3ba5ae731636af62",
                 "shasum": ""
             },
             "require": {
@@ -6687,7 +6687,7 @@
                 "twig"
             ],
             "support": {
-                "source": "https://github.com/symfony/ux-icons/tree/v3.9.0"
+                "source": "https://github.com/symfony/ux-icons/tree/v3.9.1"
             },
             "funding": [
                 {
@@ -6707,8 +6707,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T09:12:40+00:00",
-            "published-time": "2026-12-11T10:41:02+00:00"
+            "time": "2026-12-15T18:30:06+00:00",
+            "published-time": "2026-12-16T10:24:57+00:00"
         },
         {
             "name": "symfony/ux-turbo",
