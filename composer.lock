@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9d251cf48f4f659a2958e6e9e64cc0d0",
+    "content-hash": "4ea42a0533b887f62a38ce8183595879",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -6712,16 +6712,16 @@
         },
         {
             "name": "symfony/ux-turbo",
-            "version": "v3.9.0",
+            "version": "v3.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/ux-turbo.git",
-                "reference": "2122d1f76775c1a948e9938c139890219effbed5"
+                "reference": "56c01d9a854dfbb039f73f8f78e5757eae2ae586"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/ux-turbo/zipball/2122d1f76775c1a948e9938c139890219effbed5",
-                "reference": "2122d1f76775c1a948e9938c139890219effbed5",
+                "url": "https://api.github.com/repos/symfony/ux-turbo/zipball/56c01d9a854dfbb039f73f8f78e5757eae2ae586",
+                "reference": "56c01d9a854dfbb039f73f8f78e5757eae2ae586",
                 "shasum": ""
             },
             "require": {
@@ -6792,7 +6792,7 @@
                 "turbo-stream"
             ],
             "support": {
-                "source": "https://github.com/symfony/ux-turbo/tree/v3.9.0"
+                "source": "https://github.com/symfony/ux-turbo/tree/v3.9.1"
             },
             "funding": [
                 {
@@ -6812,8 +6812,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-11T10:40:37+00:00",
-            "published-time": "2026-12-11T10:41:00+00:00"
+            "time": "2026-12-16T10:24:25+00:00",
+            "published-time": "2026-12-16T10:25:04+00:00"
         },
         {
             "name": "symfony/ux-twig-component",
