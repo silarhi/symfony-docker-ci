@@ -673,6 +673,9 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     cache?: bool|array{
  *         enabled?: bool|Param, // Resolved at compile time // Default: false
  *     },
+ *     clock?: bool|array{
+ *         enabled?: bool|Param, // Resolved at compile time // Default: false
+ *     },
  *     html?: bool|array{
  *         enabled?: bool|Param, // Resolved at compile time // Default: true
  *     },
@@ -1340,6 +1343,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         profiles_sampler?: scalar|Param|null,
  *         profile_session_sample_rate?: float|Param, // The sampling factor to apply to continuous profiling sessions. A value of 0 disables continuous profiling, and a value of 1 profiles every session.
  *         profile_lifecycle?: "manual"|"trace"|Param, // Whether the continuous profiler is started and stopped manually ("manual") or runs while a sampled transaction is active ("trace").
+ *         profiler_factory?: scalar|Param|null,
  *         enable_logs?: bool|Param,
  *         log_flush_threshold?: mixed, // Default: null
  *         metric_flush_threshold?: mixed, // Default: null
@@ -1419,6 +1423,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         http_ssl_verify_peer?: bool|Param,
  *         http_ssl_native_ca?: bool|Param,
  *         http_compression?: bool|Param,
+ *         http_enable_curl_share_handle?: bool|Param,
  *         capture_silenced_errors?: bool|Param,
  *         max_request_body_size?: "none"|"never"|"small"|"medium"|"always"|Param,
  *         class_serializers?: array<scalar|Param|null>,
@@ -1428,6 +1433,10 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         capture_soft_fails?: bool|Param, // Default: true
  *         isolate_breadcrumbs_by_message?: bool|Param, // Default: false
  *         isolate_context_by_message?: bool|Param, // Default: false
+ *     },
+ *     scheduler?: bool|array{ // Sends cron check-ins for every recurring message of the Symfony Scheduler.
+ *         enabled?: bool|Param, // Resolved at compile time // Default: false
+ *         excluded_messages?: list<scalar|Param|null>,
  *     },
  *     tracing?: bool|array{
  *         enabled?: bool|Param, // Default: true
