@@ -24,7 +24,7 @@
         "symfony/form": "~8.2.2",
         "symfony/framework-bundle": "~8.2.2",
         "symfony/monolog-bundle": "^4.1.0",
-        "symfony/reprise": "^1.5.1",
+        "symfony/reprise": "^1.6.0",
         "symfony/runtime": "~8.2.1",
         "symfony/security-bundle": "~8.2.2",
         "symfony/stimulus-bundle": "^3.9.0",

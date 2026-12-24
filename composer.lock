@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1f93e7f8a3ad0d1fa53f05ecb106ecb6",
+    "content-hash": "2f321e4ad30f214dece434d5b5aab01a",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -5352,16 +5352,16 @@
         },
         {
             "name": "symfony/reprise",
-            "version": "v1.5.1",
+            "version": "v1.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/reprise.git",
-                "reference": "e9b5db81f53194aa1ff18546b8220fd6eb15c599"
+                "reference": "f405bcb8f45abf453cdc21d07cdbe1eb9d8aebce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/reprise/zipball/e9b5db81f53194aa1ff18546b8220fd6eb15c599",
-                "reference": "e9b5db81f53194aa1ff18546b8220fd6eb15c599",
+                "url": "https://api.github.com/repos/symfony/reprise/zipball/f405bcb8f45abf453cdc21d07cdbe1eb9d8aebce",
+                "reference": "f405bcb8f45abf453cdc21d07cdbe1eb9d8aebce",
                 "shasum": ""
             },
             "require": {
@@ -5416,7 +5416,7 @@
             ],
             "support": {
                 "issues": "https://github.com/symfony/reprise/issues",
-                "source": "https://github.com/symfony/reprise/tree/v1.5.1"
+                "source": "https://github.com/symfony/reprise/tree/v1.6.0"
             },
             "funding": [
                 {
@@ -5436,8 +5436,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-04T08:21:38+00:00",
-            "published-time": "2026-12-04T08:21:52+00:00"
+            "time": "2026-12-21T22:17:47+00:00",
+            "published-time": "2026-12-21T22:17:56+00:00"
         },
         {
             "name": "symfony/routing",
