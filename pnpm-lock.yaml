@@ -206,7 +206,7 @@ importers:
         version: 1.1.0(react@19.3.1)
       '@symfony/reprise':
         specifier: ^1.5.1
-        version: 1.5.1(@hotwired/stimulus@3.2.2)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
+        version: 1.6.0(@hotwired/stimulus@3.2.2)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
       '@symfony/ux-turbo':
         specifier: file:vendor/symfony/ux-turbo/assets
         version: file:vendor/symfony/ux-turbo/assets(@hotwired/stimulus@3.2.2)(@hotwired/turbo@8.0.23)
@@ -818,8 +818,8 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@symfony/reprise@1.5.1':
-    resolution: {integrity: sha512-MbNFjqDmdwukWAYFECEXLmUrFduljLYVhEnbANTIaPHXbvTDMe76GYyqET0btFMF1NsdYLlE0C/8EDLdPydveg==}
+  '@symfony/reprise@1.6.0':
+    resolution: {integrity: sha512-UWlQuCVIC1FNuFcPLpoqRrVkLf9lC4mBMyG5R5Vml9+bFyZ7M1bEM+sMMZWxRgur5gd+nVW0bZxeba2FlnqepA==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0}
     peerDependencies:
       '@hotwired/stimulus': '>=3'
@@ -1772,7 +1772,7 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@symfony/reprise@1.5.1(@hotwired/stimulus@3.2.2)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))':
+  '@symfony/reprise@1.6.0(@hotwired/stimulus@3.2.2)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))':
     dependencies:
       unplugin: 3.8.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(yaml@2.9.1))
     optionalDependencies:
