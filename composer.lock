@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6b0e94f81d41687bfd0ff71c1d8aff44",
+    "content-hash": "efe9de37ea5ba80023f0e043dbd73210",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -631,16 +631,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.11.3",
+            "version": "2.11.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "8d54a11cf9b4eb10e4a528937bc55a184a17ae2f"
+                "reference": "40183ae4b7f5c89f504adce530d2f3925faff961"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/8d54a11cf9b4eb10e4a528937bc55a184a17ae2f",
-                "reference": "8d54a11cf9b4eb10e4a528937bc55a184a17ae2f",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/40183ae4b7f5c89f504adce530d2f3925faff961",
+                "reference": "40183ae4b7f5c89f504adce530d2f3925faff961",
                 "shasum": ""
             },
             "require": {
@@ -730,8 +730,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-24T13:22:45+00:00",
-            "published-time": "2026-12-24T13:23:12+00:00"
+            "time": "2026-12-24T17:52:04+00:00",
+            "published-time": "2026-12-24T17:59:10+00:00"
         },
         {
             "name": "league/config",
