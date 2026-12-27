@@ -52,6 +52,8 @@ workflows:
         jobs:
             - build
             - deploy:
+                  # Un seul déploiement à la fois : deux deploy.sh simultanés laissent le conteneur recréé mais pas démarré
+                  serial-group: << pipeline.project.slug >>/deploy
                   requires:
                       - build
                   filters:

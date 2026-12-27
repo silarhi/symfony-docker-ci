@@ -217,6 +217,7 @@ Located in `.circleci/config.yml`:
 
 - SSH to production server
 - Execute `deploy.sh` script
+- One deploy at a time (`serial-group`): concurrent `deploy.sh` runs left the container created but not started
 
 ### GitHub Actions
 
