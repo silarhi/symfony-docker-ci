@@ -32,14 +32,14 @@
         "@hotwired/stimulus": "^3.2.2",
         "@hotwired/turbo": "^8.0.23",
         "@silarhi/ux-icons-js": "^1.1.0",
-        "@symfony/reprise": "^1.5.1",
+        "@symfony/reprise": "^1.6.0",
         "@symfony/ux-turbo": "file:vendor/symfony/ux-turbo/assets",
         "@types/node": "^26.6.12",
         "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
-        "@vitejs/plugin-react": "^6.3.1",
+        "@vitejs/plugin-react": "^6.4.0",
         "husky": "^9.1.7",
-        "knip": "^6.57.0",
+        "knip": "^6.59.0",
         "lint-staged": "^17.7.1",
         "postcss": "^8.5.35",
         "prettier": "^3.10.3",
@@ -47,10 +47,10 @@
         "react-dom": "^19.3.1",
         "sass": "^1.109.0",
         "typescript": "^7.1.2",
-        "vite": "^8.4.4"
+        "vite": "^8.4.6"
     },
     "dependencies": {
-        "@tabler/core": "^1.8.5"
+        "@tabler/core": "^1.8.6"
     },
     "packageManager": "pnpm@12.30.1"
 }
